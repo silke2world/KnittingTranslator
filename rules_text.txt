@@ -3,10 +3,7 @@
 # neu
 
 1-to-7 inc=7 M. aus 1 M. zunehmen | aus 1 Masche 7 Maschen herausstricken: (1re, U, 1re, U, 1re, U, 1re) in die gleiche Masche
-p3so-k1-yo-k1=3 M. überzogen zus. | 3. Masche über die ersten 2 Maschen ziehen, 1 re M., U, 1 re M.
 ctr dbl inc=zentr. Doppelzunahme | 1 M. re verschr., 1 M. re in gleiche M., Faden zwischen Maschen aufnehmen und verschränkt abstricken
-RS=Hinreihe
-WS=Rückreihe
 
 # Allgemeine Begriffe
 
@@ -20,15 +17,16 @@ rounds=Runden
 round=Runde
 repeat from=wiederhole ab
 repeat=wiederhole
+RS=Hinreihe 
 ssk=2 re überz. zus|2 Maschen rechts überzogen zusammenstricken
 st=M.|Masche
 to last st=bis zur letzten Masche
 turn=Arbeit wenden
 twice=2x|zweimal die Anweisungen in der Klammer stricken
+WS=Rückreihe
 yo=U|Umschlag
 
 # Abnahmen 
-
 
 sl1-k2tog-psso=dop. überz. Abn.| 1 doppelt überzogene Abnahme: 1 Masche rechts abheben, die folgenden 2 Maschen rechts zusammenstricken und die abgehobene Masche darüberziehen
 Sl2-k1-p2sso=dop. re überz. Abn.|  1 doppelt rechts überzogene Abnahme: 2 Maschen abheben (wie zum rechts zusammenstricken), die folgende Masche rechts stricken und die abgehobenen Masche über die gestrickte Masche heben.
@@ -51,7 +49,7 @@ pfb=pfb|purl front back: 1 Masche links stricken und aus derselben Masche noch 1
 (k1, p1) in next st=(1re, 1li) in nächste Masche|(1re, 1li) in die nächste Masche
 (p1, k1) in next st=(1li, 1re) in nächste Masche|(1li, 1re) in die nächste Masche
 
-ctr dbl inc=ctr dbl inc (Vorderseite)
+ctr dbl inc=zentr. Doppelzunahme | 1 M. re verschr., 1 M. re in gleiche M., Faden zwischen Maschen aufnehmen und verschränkt abstricken
 
 (k1, p1, k1) in next st=(1re, 1li, 1re) in nächste Masche|(1re, 1li, 1re) in die nächste Masche
 (p1, k1, p1) in next st=(1li, 1re, 1li) in nächste Masche|(1li, 1re, 1li) in die nächste Masche
@@ -113,3 +111,18 @@ CO=anschlagen|cast on: Maschen anschlagen
 
 2/1 RT=2/1 RT|1 M. auf eine Hilfsnadel nach hinten legen, 2 M. re verschr von der linken Nadel, 1 M. re verschr von der Hilfsnadel abstricken.
 2/1 RPT=2/1 RPT|1 M. auf eine Hilfsnadel nach hinten legen, 2 M. re verschr von der linken Nadel, 1 M. li von der Hilfsnadel abstricken.
+
+
+# Maschengruppen
+
+p2so-yo-k1=p2so-yo-k1|Zweite Masche auf der linken Nadel über die erste Masche ziehen, Umschlag, re M.
+p3so-k1-yo-k1=p3so-k1-yo-k1|3. Masche über die ersten 2 Maschen ziehen, 1 re M., U, 1 re M.
+p3so-k1-yo-ssk=p3so-k1-yo-ssk|Dritte Masche auf der linken Nadel über die ersten beiden Maschen ziehen und von der Nadel lassen, re M., Umschlag, 2 M. rechts überzogen zusammenstricken
+sl1-k1-yo-k1-psso=sl1-k1-yo-k1-psso|Hebe eine Masche wie zum Linksstricken ab, 1 re M., U, 1 re M. Hebe nun die abgehobene Masche über die drei folgenden Maschen (re, U, re).
+sl1-k1-yo-psso=sl1-k1-yo-psso|Hebe eine Masche wie zum Linksstricken ab. 1 re M., Umschlag. Hebe nun die abgehobene Masche über die beiden folgenden Maschen (re, U).
+sl1-k2-psso=sl1-k2-psso|Hebe eine Masche wie zum links stricken ab. Stricke 2 rechte Maschen. Hebe die abgehobene Masche über die beiden gestrickten.
+sl1-k2-yo-psso=sl1-k2-yo-psso|Hebe eine Masche wie zum Linksstricken ab. 2 re M., Umschlag. Hebe nun die abgehobene Masche über die folgenden Maschen (2 re, U).
+sl1-k3-psso=sl1-k3-psso|Hebe eine Masche wie zum links stricken ab. Stricke 3 rechte Maschen. Hebe die abgehobene Masche über die drei gestrickten.
+sl1-p2-psso=sl1-p2-psso|Hebe eine Masche wie zum links stricken ab. Stricke 2 linke Maschen. Hebe die abgehobene Masche über die beiden gestrickten.
+sl1-p3-psso=sl1-p3-psso|Hebe eine Masche wie zum links stricken ab. Stricke 3 linke Maschen. Hebe die abgehobene Masche über die drei gestrickten.
+sl1-p3so-k2tog-yo-k1=sl1-p3so-k2tog-yo-k1|Eine Masche wie zum Linksstricken abheben. Dritte Masche auf der linken Nadel über die ersten beiden Maschen ziehen und von der Nadel lassen. Die abgehobene Masche zurück auf die linke Nadel heben. 2 Maschen rechts zusammenstricken. Umschlag. 1 M. rechts.
