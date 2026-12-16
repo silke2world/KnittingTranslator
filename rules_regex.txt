@@ -20,6 +20,6 @@ sl(\d+) wyib=$1 M. abh. (Garn hinten) |$1 Masche(n) abheben wie zum links strick
 (\d+)/(\d+) RPC=$1/$2 RPC|$2 M. auf eine Hilfsnadel nach hinten legen, $1 M. re von der linken Nadel abstricken, $2 M. li von der Hilfsnadel abstricken.
 
 # k-Regel: verhindert Treffer in k2tog, k2-yo usw.: die Zeichen davor und danach explizit auszuschließen:
-# (?<![\w-])k(\d+)(?![\w-])=$1re|$1 Maschen rechts stricken
+(?<![\w-])k(\d+)(?![\w-])=$1re|$1 Maschen rechts stricken
 # p-Regel: verhindert Treffer in p2tog usw.: die Zeichen davor und danach explizit auszuschließen:
-# (?<![\w-])p(\d+)(?![\w-])=$1li|$1 Maschen links stricken
+(?<![\w-])p(\d+)(?![\w-])=$1li|$1 Maschen links stricken
